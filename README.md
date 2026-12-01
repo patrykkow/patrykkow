@@ -38,5 +38,5 @@ Design portfolio → **[behance.net/patrykdesign](https://behance.net/patrykdesi
 
 #### Tools
 
-**Design:** Photoshop  
+**Design:** Photoshop · Illustrator  
 **Code:** Python · PyTorch · TensorFlow/Keras · Kotlin · Java · JavaScript/React · SQL
