@@ -3,6 +3,8 @@
 Graphic designer from Wrocław who also writes code, mostly where **visual design meets AI and front-end**.
 I hold a BEng (2024) and an MSc (2026) in Computer Science. My master's thesis used a GAN to bring back detail in archival photographs.
 
+Design portfolio → **[behance.net/patrykdesign](https://behance.net/patrykdesign)**
+
 #### Selected work
 
 <table>
