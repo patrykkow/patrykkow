@@ -9,6 +9,13 @@ Design portfolio → **[behance.net/patrykdesign](https://behance.net/patrykdesi
 
 <table>
   <tr>
+    <td colspan="2" valign="top">
+      <a href="https://github.com/patrykkow/sunela-website"><img src="assets/sunela.jpg" alt="sunela.pl on a computer and a phone"></a>
+      <p><b><a href="https://github.com/patrykkow/sunela-website">Sunela – company website</a></b> · <a href="https://sunela.pl">sunela.pl</a><br>
+      <sub>Live website for a fruit and vegetable distributor · 7 languages from one page · HTML, CSS, JavaScript, Node.js · built with Claude Code</sub></p>
+    </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/patrykkow/srgan-archival-photo-restoration"><img src="assets/srgan.png" alt="Bicubic vs SRGAN upscaling of the same crop"></a>
       <p><b><a href="https://github.com/patrykkow/srgan-archival-photo-restoration">SRGAN for archival photo restoration</a></b><br>
