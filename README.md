@@ -1,7 +1,7 @@
 ### Hi, I'm Patryk 👋
 
 Graphic designer from Wrocław who also writes code, mostly where **visual design meets AI and front-end**.
-I hold a BEng (2024) and an MSc (2026) in Computer Science. My master's thesis used a GAN to bring back detail in archival photographs.
+I hold a BEng in Mobile Application Programming (2024) and an MSc in Artificial Intelligence and Machine Learning (2026) from WSB Merito University in Wrocław. My master's thesis used a GAN to bring back detail in archival photographs.
 
 Design portfolio → **[behance.net/patrykdesign](https://behance.net/patrykdesign)**
 
@@ -38,5 +38,5 @@ Design portfolio → **[behance.net/patrykdesign](https://behance.net/patrykdesi
 
 #### Tools
 
-**Design:** Photoshop · Illustrator  
-**Code:** Python · PyTorch · TensorFlow/Keras · Kotlin · Java · JavaScript/React · SQL
+**Design:** Photoshop · Illustrator · InDesign · After Effects · Figma  
+**Code:** Python · PyTorch · TensorFlow/Keras · HTML/CSS · JavaScript/React · Kotlin · Java · SQL
